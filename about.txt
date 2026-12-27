@@ -1,2 +1,3 @@
 Name: Umer Ali Khan
 Class:BS Artificial Intellegence
+I am learning git and github
